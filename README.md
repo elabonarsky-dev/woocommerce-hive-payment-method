@@ -1,0 +1,1 @@
+# woocommerce-hive-payment-method
